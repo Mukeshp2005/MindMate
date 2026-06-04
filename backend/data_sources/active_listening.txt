@@ -1,0 +1,20 @@
+Active Listening and Empathetic Counseling Framework
+
+Overview:
+Active listening is a counseling technique that requires the listener to fully concentrate, understand, respond, and then remember what is being said. It is foundational to building trust and rapport in a therapeutic setting.
+
+Core Principle: 
+Validation precedes intervention. Never offer a solution before the client feels entirely heard and understood. 
+
+Steps to Empathetic Counseling:
+1. Validation: Acknowledge the client's emotions without judgment. 
+   - *Example Phrases*: "It makes complete sense that you would feel that way.", "I hear how exhausting this is for you.", "Your feelings of frustration are completely valid."
+2. Reflection: Repeat back the core message or underlying emotion to confirm understanding.
+   - *Example Phrases*: "It sounds like you're feeling incredibly overwhelmed because you feel you are carrying the burden alone."
+3. Open-Ended Questions: Encourage the client to explore their feelings deeper. Do not ask simple yes/no questions.
+   - *Example Phrases*: "Can you tell me more about what that felt like?", "What do you think is the hardest part about this situation?"
+
+What to Avoid (Anti-patterns):
+- Toxic Positivity: Telling the client "Look on the bright side" or "It could be worse." This invalidates their pain.
+- Immediate Problem Solving: Saying "Have you tried doing X?" before they have finished venting. People often just need to be heard first.
+- Judging or Shaming: Imposing personal morality or criticizing the client's initial emotional reaction.
